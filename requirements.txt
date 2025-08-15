@@ -1,0 +1,6 @@
+torch==2.8.0
+torchvision==0.23.0
+facenet-pytorch==2.5.2
+opencv-python
+face_recognition
+numpy
